@@ -1,0 +1,13 @@
+# CLI Banking App (Java)
+
+Simple banking system built in Java.
+
+## Features
+- Create account
+- Deposit
+- Withdraw
+- Check balance
+
+## Tech
+- Java
+- OOP
